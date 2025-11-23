@@ -40,7 +40,7 @@ def main():
         network_base = ".".join(local_ip.split('.')[:-1]) + "."
         print(f"Scanning network: {network_base}1-254")
     except:
-        network_base = "192.168.1."  # fallback to your original
+        network_base = "192.168.43."  # fallback to your original
         print(f"Using fallback network: {network_base}1-254")
     
     found_devices = []
